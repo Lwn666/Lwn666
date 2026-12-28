@@ -11,6 +11,8 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
@@ -18,9 +20,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      # 统计卡需要以本人身份读 GraphQL（含私有贡献），GITHUB_TOKEN 只能看到公开贡献。
+      # 在仓库 Secrets 里配置 PROFILE_TOKEN（经典 PAT，repo 权限）后才会自动刷新；
+      # 没配置时跳过这一步，沿用现有统计卡。
       - name: Render GitHub stats card
+        if: env.PROFILE_TOKEN != ''
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ env.PROFILE_TOKEN }}
         run: python3 scripts/render_stats.py
 
       - name: Sync plugin count in README

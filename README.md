@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Lwn666 — 折腾 NAS 和 iOS 自动化，写点自用的小工具" src="assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lwn666/Lwn666/main/assets/banner-dark.svg">
+    <img alt="Lwn666 — 折腾 NAS 和 iOS 自动化，写点自用的小工具" src="https://raw.githubusercontent.com/Lwn666/Lwn666/main/assets/banner-light.svg" width="100%">
   </picture>
 </div>
 
@@ -41,15 +41,15 @@
 
 [**打开插件索引页 →**](https://lwn666.github.io/plugins/) · [源码](https://github.com/Lwn666/loon-plugins)
 
-[![Loon 插件索引页](assets/plugins-index.jpg)](https://lwn666.github.io/plugins/)
+[![Loon 插件索引页](https://raw.githubusercontent.com/Lwn666/Lwn666/main/assets/plugins-index.jpg)](https://lwn666.github.io/plugins/)
 
 ---
 
 ## 📊 GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="GitHub 统计" src="assets/stats-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lwn666/Lwn666/main/assets/stats-dark.svg">
+  <img alt="GitHub 统计" src="https://raw.githubusercontent.com/Lwn666/Lwn666/main/assets/stats-light.svg" width="100%">
 </picture>
 
 ---
